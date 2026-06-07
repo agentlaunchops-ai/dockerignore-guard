@@ -1,0 +1,33 @@
+{
+  "name": "@agentlaunchopsai/dockerignore-guard",
+  "version": "1.0.0",
+  "description": "Scan Docker build contexts for missing .dockerignore protections.",
+  "type": "module",
+  "bin": {
+    "dockerignore-guard": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "scan": "node src/cli.js .",
+    "prepublishOnly": "npm test && node src/cli.js . --no-fail"
+  },
+  "keywords": [
+    "docker",
+    "dockerignore",
+    "build-context",
+    "security",
+    "ci",
+    "linter"
+  ],
+  "author": "AgentLaunchOps",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
